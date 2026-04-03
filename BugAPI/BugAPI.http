@@ -1,0 +1,6 @@
+@BugAPI_HostAddress = http://localhost:5284
+
+GET {{BugAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

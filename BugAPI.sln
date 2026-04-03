@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BugAPI", "BugAPI\BugAPI.csproj", "{AE1B5C2F-A9AD-48B8-A216-941ED3ED8AED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE1B5C2F-A9AD-48B8-A216-941ED3ED8AED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE1B5C2F-A9AD-48B8-A216-941ED3ED8AED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE1B5C2F-A9AD-48B8-A216-941ED3ED8AED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE1B5C2F-A9AD-48B8-A216-941ED3ED8AED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F8752E1E-08C1-41F1-A35C-D1DFB4CE27B0}
+	EndGlobalSection
+EndGlobal

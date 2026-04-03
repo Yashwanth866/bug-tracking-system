@@ -1,0 +1,65 @@
+[
+  {
+    "ContainingType": "BugAPI.Controllers.BugController",
+    "Method": "Get",
+    "RelativePath": "api/Bug",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BugAPI.Controllers.BugController",
+    "Method": "Post",
+    "RelativePath": "api/Bug",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "bug",
+        "Type": "BugAPI.Controllers.Bug",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BugAPI.Controllers.BugController",
+    "Method": "Put",
+    "RelativePath": "api/Bug/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedBug",
+        "Type": "BugAPI.Controllers.Bug",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BugAPI.Controllers.BugController",
+    "Method": "Delete",
+    "RelativePath": "api/Bug/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
