@@ -94,6 +94,8 @@ baseUrl = 'https://localhost:5001/api';
 ## 📸 Screenshots
 
 <img width="1920" height="1080" alt="{0F6A8E2D-096B-450F-B2AC-7245711BB546}" src="https://github.com/user-attachments/assets/2e85d222-7c1a-4fd5-bf2c-d7226acb34ba" />
+<img width="1920" height="1080" alt="{72ECDF03-0D2A-41A5-852F-922950422422}" src="https://github.com/user-attachments/assets/4c67dbc1-8b12-4d4f-bade-1850840bec63" />
+
 
 
 ---
